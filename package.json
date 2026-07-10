@@ -31,8 +31,13 @@
   },
   "dependencies": {
     "@langchain/core": "^1.2.2",
+    "@langchain/mcp-adapters": "^1.1.3",
+    "cosmiconfig": "^9.0.2",
+    "cosmjs": "^0.0.1-security",
     "deepagents": "^1.10.7",
+    "dockerode": "^5.0.1",
     "langchain": "^1.5.3",
+    "typescript": "^7.0.2",
     "zod": "^4.4.3"
   }
 }
